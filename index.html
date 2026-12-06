@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valerio Nicosia</title>
+<meta name="description" content="Valerio Nicosia, Lead Data Scientist in Sky Italia. Con IS.FO.TER. a Catania lavora a un ufficio studi economici e statistici e ad analisi territoriali per enti e associazioni.">
+<meta name="author" content="Valerio Nicosia">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)">
+<!-- Quando il dominio sarà attivo, sostituire https://nicosiav.github.io/ con https://www.valerionicosia.it/ -->
+<link rel="canonical" href="https://nicosiav.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Valerio Nicosia · Lead Data Scientist">
+<meta property="og:description" content="Modelli che aiutano a decidere: in Sky Italia e, con IS.FO.TER., per il territorio di Catania.">
+<meta property="og:url" content="https://nicosiav.github.io/">
+<!-- <meta property="og:image" content="https://nicosiav.github.io/og-image.png"> -->
+<meta property="profile:first_name" content="Valerio">
+<meta property="profile:last_name" content="Nicosia">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141414'/%3E%3Ccircle cx='23' cy='16' r='5' fill='%2300606b'/%3E%3Ccircle cx='10' cy='16' r='2.5' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Valerio Nicosia",
+  "jobTitle": "Lead Data Scientist / Data Science Manager",
+  "url": "https://nicosiav.github.io/",
+  "email": "mailto:valerionicosia@outlook.com",
+  "worksFor": {"@type": "Organization", "name": "Sky Italia"},
+  "affiliation": {"@type": "Organization", "name": "IS.FO.TER.", "description": "Ufficio Studi Economici e Statistici (U.S.E.S.)"},
+  "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Bologna Business School"}, {"@type": "CollegeOrUniversity", "name": "Università degli Studi di Catania"}],
+  "knowsLanguage": ["it", "en"],
+  "knowsAbout": ["Data science", "Machine learning", "Sistemi di raccomandazione", "Statistica territoriale", "Uffici studi e osservatori", "Indagini statistiche", "Dashboard", "Python", "SQL", "BigQuery", "Google Cloud Platform"],
+  "sameAs": ["https://www.linkedin.com/in/valerionicosia"]
+}
+</script>
+<style>
+/* VOICE  personale, sobrio, in prima persona: il sito di un professionista, non una brochure
+   IDEA   una pagina di taccuino da analista: colonna di testo stretta, etichette a margine, i dati che sporgono oltre la colonna
+   PICTURE la striscia logaritmica degli affitti brevi: Librino 0,8, Aci Castello 35,1, centro storico 584 annunci per km²
+   COLOUR bianco pieno, inchiostro quasi nero, un solo ottanio per il dato che conta; di notte nero e un ottanio più chiaro
+   TYPE   Geist in tutti i pesi, cifre tabulari nei numeri
+   LAYOUT colonna da 720px con etichette a sinistra; figure larghe fino a 1040px; sul telefono le etichette salgono sopra */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0d0d);--ink:light-dark(#141414,#ececea);--mute:light-dark(#6a6a68,#8f8f8c);--line:light-dark(#e9e9e6,#232322);--soft:light-dark(#f5f5f3,#161615);--acc:light-dark(#00606b,#3fb8c4)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1.5px;text-underline-offset:4px;transition:text-decoration-color .2s}
+a:hover{text-decoration-color:var(--acc)}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+p{margin:0 0 14px}
+.num{font-variant-numeric:tabular-nums}
+.col{width:min(720px,100% - 32px);margin-inline:auto}
+.wide{width:min(1040px,100% - 32px);margin-inline:auto}
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.top.on{border-bottom-color:var(--line)}
+header.top .col{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 20px;min-height:60px}
+.brand{font-weight:600;text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;flex-wrap:wrap;gap:0 18px}
+nav a{text-decoration:none;color:var(--mute);font-size:15px;padding:10px 0}
+nav a:hover{color:var(--ink)}
+.intro{padding:clamp(48px,9vw,112px) 0 clamp(28px,4vw,40px)}
+.role{color:var(--mute);margin-bottom:18px;font-size:15px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.18;letter-spacing:-.025em;font-weight:450;margin:0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--mute)}
+.cta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:15px}
+.cta a{display:inline-flex;align-items:center;min-height:44px}
+.cta .pri{background:var(--ink);color:var(--bg);text-decoration:none;padding:0 18px;border-radius:999px;font-weight:500;transition:transform .2s}
+.cta .pri:hover{transform:translateY(-1px)}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.16s}.d3{animation-delay:.3s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+/* figura principale */
+.strip{margin:clamp(24px,4vw,48px) auto 0;padding:clamp(22px,3vw,36px);background:var(--soft);border-radius:14px}
+.strip .hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;align-items:baseline}
+.strip h2{font-size:17px;font-weight:600;margin:0;letter-spacing:-.01em}
+.strip .hd span{color:var(--mute);font-size:14px}
+.axis{position:relative;height:190px;margin:22px 0 4px}
+.axis .base{position:absolute;left:0;right:0;top:118px;height:2px;background:var(--line)}
+.tk{position:absolute;top:110px;width:1px;height:18px;background:color-mix(in srgb,var(--mute) 45%,transparent)}
+.tl{position:absolute;top:134px;transform:translateX(-50%);font-size:13px;color:var(--mute);white-space:nowrap}
+.pt{position:absolute;top:0;height:120px;transition:left 1.2s cubic-bezier(.2,.7,.2,1)}
+.pt i{position:absolute;bottom:-7px;left:-8px;width:16px;height:16px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px var(--soft)}
+.pt.hot i{background:var(--acc);width:22px;height:22px;left:-11px;bottom:-10px}
+.pt .lb{position:absolute;bottom:26px;left:0;transform:translateX(-50%);text-align:center;white-space:nowrap}
+.pt .lb b{display:block;font-size:clamp(24px,3.6vw,40px);font-weight:600;letter-spacing:-.03em;line-height:1}
+.pt.hot .lb b{color:var(--acc)}
+.pt .lb small{font-size:13.5px;color:var(--mute)}
+.pt.first .lb{transform:translateX(-12px);text-align:left}
+.pt.last .lb{transform:translateX(calc(-100% + 12px));text-align:right}
+.strip .cap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:8px 32px;border-top:1px solid var(--line);padding-top:16px;margin-top:8px}
+.strip .cap p{margin:0;font-size:15px}
+.strip .cap .src{color:var(--mute);font-size:13.5px}
+/* sezioni */
+section.s{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 32px;padding:clamp(40px,6vw,64px) 0;border-top:1px solid var(--line)}
+section.s>h2{font-size:14px;font-weight:500;color:var(--mute);margin:4px 0 0;letter-spacing:0}
+h3{font-size:18px;font-weight:600;letter-spacing:-.015em;margin:0 0 6px;line-height:1.3}
+.item{padding-bottom:26px}
+.item:last-child{padding-bottom:0}
+.item .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;align-items:baseline}
+.item .meta span{color:var(--mute);font-size:14px;white-space:nowrap}
+.item p,.s p{color:color-mix(in srgb,var(--ink) 84%,var(--bg))}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.rows li:first-child{padding-top:0}
+.rows li:last-child{border-bottom:0}
+.rows .k{color:var(--mute);font-size:14.5px;padding-top:1px}
+.figs li{grid-template-columns:8.5em minmax(0,1fr)}
+.figs li .k{font-size:22px;font-weight:600;color:var(--ink);letter-spacing:-.02em;white-space:nowrap;padding-top:0;line-height:1.3}
+.units{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin:24px 0 28px}
+.u .g{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px}
+.u .g i{aspect-ratio:1;border-radius:2px;background:var(--line)}
+.u .g i.f{background:var(--acc)}
+.u b{display:block;font-size:30px;font-weight:600;letter-spacing:-.03em;margin-top:12px;line-height:1.1}
+.u span{font-size:14px;color:var(--mute)}
+.press{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14.5px;color:var(--mute);margin-top:6px}
+.small{font-size:14.5px;color:var(--mute) !important}
+.mail{font-size:clamp(22px,3.4vw,30px);font-weight:500;letter-spacing:-.02em;overflow-wrap:anywhere;color:var(--ink)}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .col{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px}
+@media(max-width:700px){
+section.s{grid-template-columns:minmax(0,1fr);gap:14px}
+.strip .cap{grid-template-columns:minmax(0,1fr)}
+.units{grid-template-columns:minmax(0,1fr)}
+nav{gap:0 14px}
+nav a{font-size:14px}
+.pt .lb small{font-size:12.5px}
+}
+@media(max-width:520px){.axis{height:240px}.axis .base{top:168px}.tk{top:160px}.tl{top:184px}.pt{height:170px}.pt.md .lb{bottom:84px}.pt.md::before{content:"";position:absolute;left:0;bottom:8px;height:72px;border-left:1px dashed color-mix(in srgb,var(--mute) 60%,transparent)}}
+@media(max-width:460px){.rows li,.figs li{grid-template-columns:minmax(0,1fr);gap:0}.tl.mid{display:none}.pt .lb b{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.rise{animation:none}.pt{transition:none}.cta .pri{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top" id="hdr">
+  <div class="col">
+    <a class="brand" href="#">Valerio Nicosia</a>
+    <nav aria-label="Sezioni">
+      <a href="#lavoro">Lavoro</a>
+      <a href="#ricerca">Ricerca</a>
+      <a href="#enti">Per enti</a>
+      <a href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="col intro">
+    <p class="role rise">Lead Data Scientist / Data Science Manager</p>
+    <h1 class="rise d1">Costruisco modelli che aiutano a decidere. <em>In Sky, per scegliere quali contenuti proporre a ciascun abbonato. A Catania, con IS.FO.TER., per leggere il territorio quartiere per quartiere.</em></h1>
+    <div class="cta rise d2">
+      <a class="pri" href="#contatti">Scrivimi</a>
+      <a href="#ricerca">La ricerca sugli affitti brevi</a>
+    </div>
+  </div>
+
+  <figure class="wide strip rise d3" aria-labelledby="fig-t">
+    <div class="hd">
+      <h2 id="fig-t">Affitti brevi, annunci per km²</h2>
+      <span>Area metropolitana di Catania · luglio 2026 · scala logaritmica</span>
+    </div>
+    <div class="axis" id="axis" role="img" aria-label="Librino 0,8 annunci per chilometro quadrato, Aci Castello 35,1, centro storico di Catania 584"></div>
+    <figcaption class="cap">
+      <p>Nel centro storico gli annunci sono più di venti volte la media della città. Librino, che ha 50 dei 59 lidi e spiagge di Catania, non ne ha quasi nessuno.</p>
+      <p class="src">Dalla ricerca «Dati per decidere» di IS.FO.TER., che ho curato. Ripresa da <a href="https://www.cataniaoggi.it/catania/affitti-brevi-catania-boom-lontano-dal-mare-dati-isfoter-28-11-2026" rel="noopener">CataniaOggi</a> e <a href="https://www.catanianews.it/area-metropolitana-di-catania-6-547-annunci-centro-storico-584-kmq-librino-08/" rel="noopener">Catania News</a>.</p>
+    </figcaption>
+  </figure>
+
+  <div class="col" style="margin-top:clamp(24px,4vw,40px)">
+    <section class="s" id="lavoro" style="border-top:0">
+      <h2>Lavoro</h2>
+      <div>
+        <div class="item">
+          <div class="meta"><h3>Sky Italia</h3><span class="num">dal 2020</span></div>
+          <p>Sono Lead Data Scientist. Seguo i progetti di machine learning dall'estrazione dei dati alla messa in produzione, insieme alle persone di business che poi li usano. Il lavoro di cui vado più fiero è il sistema di raccomandazione uno a uno per film e serie, portato anche nell'app: +13% di coinvolgimento e +11% di ricavi pay-per-view.</p>
+        </div>
+        <div class="item">
+          <div class="meta"><h3>IS.FO.TER. · Ufficio Studi Economici e Statistici</h3><span class="num">dal 2026</span></div>
+          <p>Ho scritto la proposta per il nuovo ufficio studi dell'ente e ne sto definendo la struttura come principale responsabile tecnico, insieme al Comitato tecnico-scientifico. È un'attività che svolgo con l'autorizzazione di Sky.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="s" id="ricerca">
+      <h2>Ricerca</h2>
+      <div>
+        <h3>Dati per decidere: gli affitti brevi nell'area metropolitana di Catania, dai quartieri alla costa</h3>
+        <p>La prima ricerca dell'Ufficio Studi, di cui sono curatore. Abbiamo guardato gli annunci di affitti brevi attivi a luglio 2026 quartiere per quartiere e comune per comune, perché a livello di città le differenze spariscono. La più netta: tre quartieri concentrano quasi tutta l'offerta e gran parte della ristorazione.</p>
+        <div class="units" id="units" role="img" aria-label="Centro storico, Borgo-Sanzio e Ognina-Picanello: 94% degli annunci e 85% di bar e ristoranti della città"></div>
+        <ul class="rows figs">
+          <li><span class="k num">6.547</span><span>annunci attivi nell'area metropolitana</span></li>
+          <li><span class="k num">29%</span><span>degli annunci in provincia è ad Acireale, la quota più alta fuori dal capoluogo</span></li>
+          <li><span class="k num">35,1</span><span>annunci per km² ad Aci Castello, la densità più alta fuori da Catania</span></li>
+          <li><span class="k num">16,2</span><span>annunci ogni 1.000 abitanti a Nicolosi, più dei 15,7 di Catania</span></li>
+          <li><span class="k num">300 m-1 km</span><span>dalla costa: la fascia dove l'offerta si concentra. Vicino al mare, non sul mare</span></li>
+        </ul>
+        <!-- Link alle slide: da aggiungere quando saranno pubbliche -->
+        <p class="small" style="margin-top:18px">Presentata il 27 novembre 2026 alla Camera di Commercio di Catania. Le slide saranno pubblicate a breve.</p>
+      </div>
+    </section>
+
+    <section class="s" id="interventi">
+      <h2>Interventi</h2>
+      <div class="item">
+        <div class="meta"><h3>Misurare il presente per orientare lo sviluppo</h3><span class="num">27 novembre 2026</span></div>
+        <p>All'incontro «Conoscere il territorio per costruire il futuro dell'area metropolitana», alla Camera di Commercio di Catania. Ho presentato il nuovo Ufficio Studi e i risultati della ricerca, con una dimostrazione della dashboard.</p>
+        <div class="press">
+          <a href="https://lnkd.in/p/dpWuvZkt" rel="noopener">Il mio post</a>
+          <a href="https://lnkd.in/p/dJdvGFx2" rel="noopener">Confcommercio Catania</a>
+          <a href="https://www.ilgazzettinodigela.it/catania-nasce-lufficio-studi-economici-di-isfoter" rel="noopener">Il Gazzettino di Gela</a>
+          <a href="https://cronacaoggiquotidiano.it/blog-detail/post/642421/affitti-brevi-la-radiografia-dellarea-metropolitana-a-catania" rel="noopener">Cronaca Oggi</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="s" id="enti">
+      <h2>Per enti e associazioni</h2>
+      <div>
+        <p>Sto iniziando a seguire qualche progetto esterno, nei limiti del mio lavoro in Sky e valutando ogni caso. Posso essere utile soprattutto quando un ente ha dati, o ne avrebbe bisogno, e deve prendere decisioni che si possono misurare.</p>
+        <ul class="rows" style="margin-top:18px">
+          <li><span class="k">Uffici studi</span><span>Avviare un ufficio studi o un osservatorio: struttura, strumenti, governance dei dati e un piano per farlo crescere.</span></li>
+          <li><span class="k">Territorio</span><span>Analisi a livello di quartiere e di comune, con dati ufficiali e aperti, anche sui flussi di persone e competenze.</span></li>
+          <li><span class="k">Strumenti</span><span>Dashboard e report pensati per chi non lavora con i dati tutti i giorni.</span></li>
+          <li><span class="k">Ricerca</span><span>Progetti con università e fondazioni: indagini e questionari, integrazione di fonti, sistemi che incrociano competenze e opportunità.</span></li>
+          <li><span class="k">Incontri</span><span>Interventi a convegni e seminari per spiegare cosa dicono i dati, senza gergo.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="s" id="percorso">
+      <h2>Prima</h2>
+      <ul class="rows">
+        <li><span class="k num">2018-2020</span><span><b>Deloitte Risk Advisory</b>, Senior Data Scientist. Frodi, portafogli di credito, analisi di bilancio; modelli di rischio di credito ad Atene per una delle principali banche greche.</span></li>
+        <li><span class="k num">2017-2018</span><span><b>Engineering Ingegneria Informatica</b>, Data Scientist. Text mining, sentiment analysis e active learning.</span></li>
+        <li><span class="k num">2016</span><span><b>Motorsquare</b>, Data Scientist. Segmentazione dei clienti con cluster e conjoint analysis.</span></li>
+        <li><span class="k num">2001-2014</span><span>Pallavolo, prima da giocatore e poi anche da allenatore. Molto di come guido un gruppo viene da lì.</span></li>
+      </ul>
+    </section>
+
+    <section class="s" id="studi">
+      <h2>Studi e strumenti</h2>
+      <ul class="rows">
+        <li><span class="k num">2017</span><span>Master in Data Science, Bologna Business School</span></li>
+        <li><span class="k num">2016</span><span>Laurea magistrale in Finanza aziendale, Università di Catania</span></li>
+        <li><span class="k num">2011</span><span>Laurea in Economia aziendale, Università di Catania</span></li>
+        <li><span class="k">Metodi</span><span>Machine learning e deep learning, sistemi di raccomandazione, uplift modeling, stima di parametri e test d'ipotesi, statistica territoriale</span></li>
+        <li><span class="k">Tecnologie</span><span>Python, SQL, R; Google Cloud, BigQuery, Airflow; Tableau, Power BI, Qlik Sense, Streamlit, Flask</span></li>
+        <li><span class="k">Lingue</span><span>Italiano, inglese</span></li>
+      </ul>
+    </section>
+
+    <section class="s" id="contatti">
+      <h2>Contatti</h2>
+      <div>
+        <p><a class="mail" href="mailto:valerionicosia@outlook.com">valerionicosia@outlook.com</a></p>
+        <p>Oppure su <a href="https://www.linkedin.com/in/valerionicosia" rel="noopener">LinkedIn</a>. Rispondo volentieri a enti, associazioni e ricercatori.</p>
+        <p class="small" style="margin-top:22px">Lavoro a tempo pieno in Sky Italia; la collaborazione con IS.FO.TER. è autorizzata da Sky. Quello che scrivo qui è a titolo personale e non rappresenta Sky né gli enti con cui collaboro.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="col">
+    <span>© 2026 Valerio Nicosia</span>
+    <span>Aggiornato a dicembre 2026 · nessun cookie</span>
+  </div>
+</footer>
+
+<script>
+{
+  const lo = 0.4, hi = 1000;
+  const pos = v => Math.log10(v / lo) / Math.log10(hi / lo) * 100;
+  const it = n => n.toLocaleString("it-IT", {maximumFractionDigits: 1});
+  const pts = [
+    {v: 0.8, l: "Librino", c: "first"},
+    {v: 35.1, l: "Aci Castello", c: "md"},
+    {v: 584, l: "Centro storico", c: "hot last"}
+  ];
+  const ticks = [1, 10, 100, 1000];
+  const ax = document.getElementById("axis");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  ax.innerHTML = '<div class="base"></div>' +
+    ticks.map((t, i) => '<i class="tk" style="left:' + pos(t).toFixed(2) + '%"></i><span class="tl num' + (i === 1 || i === 2 ? ' mid' : '') + '" style="left:' + pos(t).toFixed(2) + '%">' + it(t) + '</span>').join("") +
+    pts.map(p => '<div class="pt ' + p.c + '" data-x="' + pos(p.v).toFixed(2) + '" style="left:' + (reduce ? pos(p.v).toFixed(2) : "0") + '%"><i></i><div class="lb"><b class="num">' + it(p.v) + '</b><small>' + p.l + '</small></div></div>').join("");
+  if (!reduce) requestAnimationFrame(() => requestAnimationFrame(() => {
+    for (const el of ax.querySelectorAll(".pt")) el.style.left = el.dataset.x + "%";
+  }));
+
+  const grid = n => '<div class="g" aria-hidden="true">' + Array.from({length: 100}, (_, i) => '<i' + (i < n ? ' class="f"' : '') + '></i>').join("") + '</div>';
+  document.getElementById("units").innerHTML =
+    '<div class="u">' + grid(94) + '<b class="num">94%</b><span>degli annunci di alloggi della città è in tre quartieri: centro storico, Borgo-Sanzio, Ognina-Picanello</span></div>' +
+    '<div class="u">' + grid(85) + '<b class="num">85%</b><span>di bar e ristoranti della città è negli stessi tre quartieri</span></div>';
+
+  const hdr = document.getElementById("hdr");
+  const onScroll = () => hdr.classList.toggle("on", scrollY > 8);
+  addEventListener("scroll", onScroll, {passive: true});
+  onScroll();
+}
+</script>
+</body>
+</html>
