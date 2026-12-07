@@ -157,3 +157,11 @@ footer .brand{font-size:20px;margin-bottom:8px}
 .r1{animation-delay:.06s}.r2{animation-delay:.12s}.r3{animation-delay:.18s}.r4{animation-delay:.24s}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
 @media(prefers-reduced-motion:reduce){.rise,.badge i{animation:none}.pt,.menu,.menu nav a,.btn{transition:none}}
+/* selettore lingua */
+.lang{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:3px;margin-left:auto;margin-right:4px}
+.lang a{display:grid;place-items:center;min-width:38px;min-height:32px;padding:0 8px;border-radius:999px;font:600 13.5px Inter,sans-serif;color:var(--mute);text-decoration:none;letter-spacing:.02em}
+.lang a:hover{color:var(--ink)}
+.lang a[aria-current]{background:var(--acc);color:var(--acc-ink)}
+@media(min-width:900px){.lang{margin-left:8px;margin-right:0}.top .nav{margin-left:auto}}
+.menu-lang{display:flex;justify-content:center;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
+.menu-lang .lang{margin:0}

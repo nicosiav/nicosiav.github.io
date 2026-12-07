@@ -29,17 +29,20 @@
     addEventListener("keydown", e => { if (e.key === "Escape" && menu.classList.contains("open")) setMenu(false); });
   }
 
+  const EN = document.documentElement.lang === "en";
+  const LOC = EN ? "en-GB" : "it-IT";
+
   // grafico logaritmico (pagina lavori)
   const ax = document.getElementById("axis");
   if (ax) {
     const lo = 0.4, hi = 1000;
     const pos = v => Math.log10(v / lo) / Math.log10(hi / lo) * 100;
-    const it = n => n.toLocaleString("it-IT", {maximumFractionDigits: 1});
+    const it = n => n.toLocaleString(LOC, {maximumFractionDigits: 1});
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const pts = [
       {v: 0.8, l: "Librino", c: "first"},
       {v: 35.1, l: "Aci Castello", c: "md"},
-      {v: 584, l: "Centro storico", c: "hot last"}
+      {v: 584, l: EN ? "Historic centre" : "Centro storico", c: "hot last"}
     ];
     const ticks = [1, 10, 100, 1000];
     ax.innerHTML = '<div class="base"></div>' +
@@ -55,7 +58,7 @@
   if (units) {
     const grid = n => '<div class="g" aria-hidden="true">' + Array.from({length: 100}, (_, i) => "<i" + (i < n ? ' class="f"' : "") + "></i>").join("") + "</div>";
     units.innerHTML =
-      '<div class="u">' + grid(94) + '<b class="num">94%</b><span>degli annunci di alloggi della città è in tre quartieri: centro storico, Borgo-Sanzio, Ognina-Picanello</span></div>' +
-      '<div class="u">' + grid(85) + '<b class="num">85%</b><span>di bar e ristoranti della città è negli stessi tre quartieri</span></div>';
+      '<div class="u">' + grid(94) + '<b class="num">94%</b><span>' + (EN ? "of the city's accommodation listings are in three neighbourhoods: historic centre, Borgo-Sanzio, Ognina-Picanello" : "degli annunci di alloggi della città è in tre quartieri: centro storico, Borgo-Sanzio, Ognina-Picanello") + '</span></div>' +
+      '<div class="u">' + grid(85) + '<b class="num">85%</b><span>' + (EN ? "of the city's bars and restaurants are in the same three neighbourhoods" : "di bar e ristoranti della città è negli stessi tre quartieri") + '</span></div>';
   }
 }
